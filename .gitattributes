@@ -1,0 +1,2 @@
+# Ignore vendored libraries for GitHub language stats
+lib/** linguist-vendored
